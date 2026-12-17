@@ -1,2 +1,2 @@
-# automa-o_tasks
+# automa_tasks
 Implementação de automações com python: automatizando etapas e processos manuais. 
